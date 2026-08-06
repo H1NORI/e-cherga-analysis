@@ -1,0 +1,190 @@
+{
+    "profile": "data-package", 
+    "name": "a8909a08-4da6-49c5-9238-6ab227059c51", 
+    "contributors": [
+        {
+            "role": "author", 
+            "email": "masliukivskyi@mtu.gov.ua", 
+            "title": "masliukivskyi_bohdan"
+        }, 
+        {
+            "role": "maintainer", 
+            "email": "a.bryhinets@mtu.gov.ua", 
+            "title": "Бригінець Андріана Василівна"
+        }
+    ], 
+    "created": "2024-07-08T11:51:58.575444", 
+    "title": "Дані з системи “Електронна черга перетину кордону”", 
+    "keywords": [
+        "електронна", 
+        "засоби", 
+        "кордону", 
+        "перетин", 
+        "пропуску", 
+        "пункт", 
+        "транспортні", 
+        "черга", 
+        "єчерга"
+    ], 
+    "version": "1.0", 
+    "licenses": [
+        {
+            "path": "http://www.opendefinition.org/licenses/cc-by", 
+            "name": "cc-by", 
+            "title": "Creative Commons Attribution"
+        }
+    ], 
+    "homepage": "https://data.gov.ua/dataset/a8909a08-4da6-49c5-9238-6ab227059c51", 
+    "id": "7dbe77fe-99a6-4e97-9193-c723945b549c", 
+    "resources": [
+        {
+            "mimetype": "text/csv", 
+            "profile": "data-resource", 
+            "name": "queue.csv", 
+            "format": "CSV", 
+            "encoding": "utf-8", 
+            "path": "https://data.gov.ua/dataset/7dbe77fe-99a6-4e97-9193-c723945b549c/resource/15c33f10-7f90-4ddb-a2a9-f6162267c7ba/download/queues.csv"
+        }, 
+        {
+            "mimetype": "text/csv", 
+            "profile": "tabular-data-resource", 
+            "name": "busQueue.csv", 
+            "encoding": "utf-8", 
+            "format": "CSV", 
+            "path": "https://data.gov.ua/datastore/dump/81168c27-7ab4-4881-8224-2af920d8ef7e", 
+            "schema": {
+                "fields": [
+                    {
+                        "type": "number", 
+                        "name": "uid", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "carrierId", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "vehicleBrand", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "carrierName", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "mainDriverCitizenship", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "vehicleTrailerNum", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "vehicleType", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "cancellationDateTime", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "permitDateTime", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "crossingName", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "interbusNum", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "status", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "isIrregularBuses", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "entryDateTime", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "vehicleCountry", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "routeName", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "cancellationPurpose", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "date", 
+                        "name": "createdDateTime", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "type", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "vehicleNum", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "waybillNum", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "irregularPermitNum", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "exitDateTime", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "text", 
+                        "name": "additionaDriverlCitizenship", 
+                        "format": "default"
+                    }, 
+                    {
+                        "type": "date", 
+                        "name": "aprovedDateTime", 
+                        "format": "default"
+                    }
+                ], 
+                "missingValues": [
+                    ""
+                ]
+            }
+        }
+    ], 
+    "description": "Набір даних містить інформації про поставку транспортного засобу у систему єЧерга та перетин кордону у пункті пропуску"
+}
