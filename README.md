@@ -13,7 +13,7 @@ A comprehensive data analytics project focused on analyzing the Ukrainian electr
 * [Analytical Hypotheses & Insights](#-analytical-hypotheses--insights)
 * [Project Structure](#-project-structure)
 * [Data Source & Datasets](#-data-source--datasets)
-* [Ukrainian Version (Українська версія)](#-ukrainian-version-українська-версія)
+* [🇺🇦 Ukrainian Version (Українська версія)](#-ukrainian-version-українська-версія)
 
 ---
 
