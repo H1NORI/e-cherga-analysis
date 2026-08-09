@@ -44,11 +44,10 @@ e-cherga-analysis/
 * **Data Source:** Official dataset of the electronic border crossing queue system ("єЧерга") on the [Ukrainian Open Data Portal](https://data.gov.ua/dataset/a8909a08-4da6-49c5-9238-6ab227059c51).
 * **Dataset Schema (e.g. Passenger Bus Queue):** Cleaned database records containing key queue attributes:
   * `uid`: Unique record identifier
-  * `carrierId` / `carrierName`: Carrier identifier and registered name
   * `vehicleBrand` / `vehicleNum`: Vehicle brand and license plate number
   * `mainDriverCitizenship` / `additionaDriverlCitizenship`: Citizenship of primary and secondary drivers
   * `crossingName`: Border crossing checkpoint name
-  * `status`: Current status of the queue record (e.g., Active, Cancelled, Completed)
+  * `status`: Current status of the queue record
   * `createdDateTime` / `aprovedDateTime`: Timestamp when the queue slot was created and approved
   * `entryDateTime` / `exitDateTime`: Timestamps for entering the waiting zone and exiting the border checkpoint
 
